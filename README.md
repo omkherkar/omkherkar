@@ -36,7 +36,6 @@ I'm a software developer and technology enthusiast focused on building practical
 
 | Project | Description | Technology |
 | --- | --- | --- |
-| [14-feb](https://github.com/omkherkar/14-feb) | An interactive experimental project featuring a button that moves away from the user's cursor. | HTML, CSS, JavaScript |
 | [Study Sync Clone](https://github.com/omkherkar/study_sycn_clone) | A cloned Study Sync website focused on recreating a polished, responsive interface. | HTML, CSS, JavaScript |
 | [EMI Calculator](https://github.com/omkherkar/Emi_calculator) | A web-based project for calculating EMI values. | HTML, CSS, JavaScript |
 | [Speaking English](https://github.com/omkherkar/Speaking-English-) | A project focused on English speaking practice and learning. | HTML, CSS |
